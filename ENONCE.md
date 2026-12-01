@@ -135,15 +135,4 @@ Ajoutez un étudiant sans aucune révision dans phpMyAdmin : il doit apparaître
 - **Filtrer le classement par promo** avec un paramètre GET.
 - **Série de jours** : afficher sur le tableau de bord le nombre de jours consécutifs avec au moins une révision.
 
-## Barème indicatif
 
-| Partie | Points |
-|---|---|
-| Ex. 1 : connexion PDO | 2 |
-| Ex. 2 : connexion étudiant | 1 |
-| Ex. 3 : tableau de bord | 5 |
-| Ex. 4 : réviser | 4 |
-| Ex. 5 : créer une carte | 3 |
-| Ex. 6 : classement | 2 |
-| Questions | 3 |
-| **Total** | **20** |
